@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: majestic-booth-2d8f6c6215-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: majestic-booth-2d8f6c6215
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
